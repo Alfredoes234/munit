@@ -1,0 +1,27 @@
+.{
+    .name = .munit,
+    .version = "0.2.0",
+    .fingerprint = 0x5a7f97ae0bd41aa0, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.18.0-dev.1851+6d8f45aa1",
+    .dependencies = .{
+        .munit = .{
+            // Follows latest commit in repo of 22/12/2026 
+            // https://github.com/ngtcp2/munit/commit/cb04288a5225645be005a521c537b83c51934ef6 
+            .url = "git+https://github.com/ngtcp2/munit#cb04288a5225645be005a521c537b83c51934ef6",
+            .hash = "N-V-__8AAIAEAgAwFnXfRLe4_pnp92hOJ6RVCWFPumQtqUFI",
+            .paths = .{
+                "COPYING",
+                "munit.c",
+                "example.c",
+                "munit.h",
+                "munitxx.h", 
+            }
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+    },
+}
